@@ -1,0 +1,9 @@
+{
+  "name": "Codex.UnityEditorUiInspector.Editor",
+  "rootNamespace": "Codex.UnityEditorUiInspector",
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true,
+  "references": []
+}
