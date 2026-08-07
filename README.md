@@ -24,6 +24,7 @@ The JSON artifact contains stable-enough selectors, semantic control kinds, disp
 - [Tasks](docs/tasks.md)
 - [Acceptance criteria](docs/acceptance.md)
 - [Constitution](docs/constitution.md)
+- [Specification methodology](docs/spec-methodology.md)
 - [Validation report](docs/validation-report.md)
 - [Change log](docs/change-log.md)
 
